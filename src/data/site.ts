@@ -8,12 +8,12 @@ export const site = {
   // Add an email here to show it on the legal pages and footer.
   email: '',
   address: {
-    street: 'Cra. 13 #7-13 B',
+    street: 'Cra. 13 A #7-13',
     area: 'Barrio 20 de Julio',
     city: 'Ibagué',
     region: 'Tolima',
   },
-  geo: { lat: 4.4525649, lng: -75.1453621 },
+  geo: { lat: 4.4529925, lng: -75.2404873 },
   placeId: 'ChIJedzrtRrFOI4RInepivZlneE',
   hours: [
     { label: 'Lunes a viernes', text: '9:00 a. m. – 6:30 p. m.', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '18:30' },
@@ -31,7 +31,7 @@ export const waDefault = wa('Hola, necesito servicio técnico para mi equipo.');
 export const links = {
   review: `https://search.google.com/local/writereview?placeid=${site.placeId}`,
   reviews: `https://www.google.com/maps/place/?q=place_id:${site.placeId}`,
-  directions: `https://www.google.com/maps/dir/?api=1&destination=${site.geo.lat},${site.geo.lng}&destination_place_id=${site.placeId}`,
+  directions: `https://www.google.com/maps/dir/?api=1&destination=${site.geo.lat},${site.geo.lng}`,
   waze: `https://waze.com/ul?ll=${site.geo.lat},${site.geo.lng}&navigate=yes`,
   embed: `https://www.google.com/maps?q=${site.geo.lat},${site.geo.lng}&z=17&output=embed`,
 };

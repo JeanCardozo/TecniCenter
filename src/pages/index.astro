@@ -185,6 +185,7 @@ const schema = [
           <details>
             <summary>{f.q}</summary>
             <p>{f.a}</p>
+            {f.q === '¿Los trabajos tienen garantía?' && <p><a href="/garantia/">Consultar la política de garantía</a></p>}
           </details>
         ))}
       </div>
